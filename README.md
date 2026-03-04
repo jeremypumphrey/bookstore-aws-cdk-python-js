@@ -1,7 +1,7 @@
-# Bookstore Monorepo — AWS CDK (Python)
+# Bookstore Monorepo — AWS CDK (Python) + Vue Frontend
 
 Minimal repo that deploys:
-- Frontend: React (Vite) -> S3 + CloudFront
+- Frontend: Vue 3 (Vite) -> S3 + CloudFront
 - Backend: Python AWS Lambda functions (add/search/delete)
 - Database: DynamoDB
 - IaC: AWS CDK v2 (Python)
@@ -9,7 +9,7 @@ Minimal repo that deploys:
 Quick flow:
 1. Install CDK dependencies: `python -m pip install -r cdk/requirements.txt`
 2. Bootstrap (first time): `cd cdk && cdk bootstrap`
-3. Build frontend: `cd frontend && VITE_API_BASE=<temp_api> npm run build` (or build after deploy)
+3. Build frontend: `cd frontend && VITE_API_BASE=<temp_api> npm install && npm run build`
 4. Deploy: `cd cdk && cdk synth && cdk deploy`
 
 Notes:
